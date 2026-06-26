@@ -1,6 +1,6 @@
 # QuickByte
 
-QuickByte is a full-stack food delivery management system built for a Database Information Systems project. It models the main workflows of a delivery platform: customer ordering, restaurant order management, delivery partner assignment, admin monitoring, analytics, notifications, and concurrency-safe transaction handling.
+QuickByte is a full-stack food delivery management  It models the main workflows of a delivery platform: customer ordering, restaurant order management, delivery partner assignment, admin monitoring, analytics, notifications, and concurrency-safe transaction handling.
 
 The project is intentionally database-heavy. It includes MySQL schema scripts, seeded demo data, stored procedures, analytical SQL queries, and transaction scenarios that demonstrate row-level locking, rollback paths, and race-condition prevention.
 
